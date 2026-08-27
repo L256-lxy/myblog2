@@ -1,0 +1,19 @@
+{
+  "hash": "5322bc45",
+  "browserHash": "04bc93d6",
+  "optimized": {
+    "vue": {
+      "src": "../../../../node_modules/vue/dist/vue.runtime.esm-bundler.js",
+      "file": "vue.js",
+      "fileHash": "42a5ddcc",
+      "needsInterop": false
+    },
+    "@theme/index": {
+      "src": "../../../../node_modules/vitepress/dist/client/theme-default/index.js",
+      "file": "@theme_index.js",
+      "fileHash": "be9c6d5e",
+      "needsInterop": false
+    }
+  },
+  "chunks": {}
+}
